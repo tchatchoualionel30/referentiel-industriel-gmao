@@ -1,0 +1,17 @@
+﻿reference;serie;site;designation;criticite;atelier;statut;motif;id_gmao;candidats;lot
+ERP-0093;00000093;Sud;Presse série 093;Moyenne;Assemblage;Isolé;Aucune série correspondante;;;1
+ERP-0094;00000094;Est;Convoyeur série 094;Haute;Finition;Isolé;Aucune série correspondante;;;1
+ERP-0095;00000095;Ouest;Moteur série 095;Haute;Logistique;Isolé;Aucune série correspondante;;;1
+ERP-0096;00000096;Nord;Pompe série 096;Moyenne;Usinage;Isolé;Aucune série correspondante;;;1
+ERP-0097;00000097;Sud;Pompe série 097;Faible;Assemblage;Isolé;Aucune série correspondante;;;1
+ERP-0098;00000098;Est;Moteur série 098;Haute;Finition;Ambigu;Série multiple;;GM-0098|GM-0098B;1
+ERP-0099;;Ouest;Presse 400 · secteur 1;Haute;Logistique;Ambigu;Série absente;;GM-0020|GM-0021|GM-0099;1
+ERP-0100;00000100;Nord;Pompe série 100;Faible;Usinage;Ambigu;Sites discordants;;GM-0100;1
+ERP-0193;00000193;Est;Moteur série 193;Faible;Finition;Isolé;Aucune série correspondante;;;2
+ERP-0194;00000194;Est;Moteur série 194;Faible;Finition;Isolé;Aucune série correspondante;;;2
+ERP-0195;00000195;Est;Pompe série 195;Moyenne;Finition;Isolé;Aucune série correspondante;;;2
+ERP-0196;00000196;Nord;Convoyeur série 196;Faible;Usinage;Isolé;Aucune série correspondante;;;2
+ERP-0197;00000197;Ouest;Moteur série 197;Haute;Logistique;Isolé;Aucune série correspondante;;;2
+ERP-0198;00000198;Est;Moteur série 198;Haute;Finition;Ambigu;Série multiple;;GM-0198|GM-0198B;2
+ERP-0199;;Ouest;Presse 400 · secteur 2;Moyenne;Logistique;Ambigu;Série absente;;GM-0120|GM-0121|GM-0199;2
+ERP-0200;00000200;Nord;Pompe série 200;Haute;Usinage;Ambigu;Sites discordants;;GM-0200;2

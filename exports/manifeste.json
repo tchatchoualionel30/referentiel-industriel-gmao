@@ -1,0 +1,19 @@
+{
+  "arret": "2026-09-30",
+  "actifs": 200,
+  "couverture": 0.92,
+  "statuts": {
+    "Apparié": 184,
+    "Isolé": 10,
+    "Ambigu": 6
+  },
+  "regles": {
+    "Série et site concordants": 184,
+    "Aucune série correspondante": 10,
+    "Série multiple": 2,
+    "Série absente": 2,
+    "Sites discordants": 2
+  },
+  "mouvements": 2,
+  "orphelins": 1
+}
